@@ -32,4 +32,4 @@ Full-stack event management system with JWT authentication, role-based access co
 ## 📫 Contact
 Email: ngpham.2807@gmail.com  
 LinkedIn: https://www.linkedin.com/in/phamkhoinguyen/
-Leetcode: https://leetcode.com/u/ilovemylife123/
+![LeetCode Stats](https://leetcard.jacoblin.cool/ilovemylife123?theme=dark&font=Baloo)
