@@ -1,6 +1,6 @@
 # Khoi Nguyen Pham
 
-AI Engineer focused on machine learning systems, from research to production. Currently building root cause analysis for a national backbone network and publishing first-author work at MAPR 2026 (IEEE Xplore, Scopus-indexed).
+ML Engineer focused on machine learning systems, from research to production. Currently building root cause analysis for a national backbone network and publishing first-author work at MAPR 2026 (IEEE Xplore, Scopus-indexed).
 
 Ho Chi Minh City, Vietnam
 
