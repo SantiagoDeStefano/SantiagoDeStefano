@@ -38,10 +38,10 @@ RAG system over 1,567 Kubernetes docs with FAISS and a ReAct agent with tool-cal
 
 ## Technical Skills
 
-**Languages:** Python, TypeScript, SQL
-**ML:** PyTorch, Transformers, NLP, Fine-tuning
-**Systems and Infra:** Kubernetes, AWS, Docker, Git, GitHub Actions, MLflow
-**Backend:** Node.js, Express.js, PostgreSQL, MongoDB
+- **Languages:** Python, TypeScript, SQL
+- **ML:** PyTorch, Transformers, NLP, Fine-tuning
+- **Systems and Infra:** Kubernetes, AWS, Docker, Git, GitHub Actions, MLflow
+- **Backend:** Node.js, Express.js, PostgreSQL, MongoDB
 
 ## Education
 
